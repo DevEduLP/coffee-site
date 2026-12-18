@@ -1,0 +1,129 @@
+.coffee-menu {
+  padding: 60px 8% 100px;
+  background-color: #ffffff;
+  margin-top: -70px;
+}
+
+.coffee-menu-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.coffee-menu-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.coffee-menu-header h2 {
+  color: #603809;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.coffee-menu-header p {
+  color: #707070;
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.coffee-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.coffee-card {
+  position: relative;
+  background-color: #fff9f1;
+  border: 1px solid rgba(249, 192, 106, 0.42);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 44px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 15px;
+}
+
+.coffee-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(96, 56, 9, 0.1);
+}
+
+.coffee-card-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.coffee-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.coffee-card-info {
+  padding: 18px 16px 0;
+}
+
+.coffee-card-info h3 {
+  color: #603809;
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+
+.coffee-ratio {
+  color: #1e1e1e;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.coffee-price {
+  color: #603809;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.coffee-card-btn {
+  position: absolute;
+  bottom: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #f9c06a;
+  color: #1e1e1e;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 28px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(249, 192, 106, 0.35);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.coffee-card-btn:hover {
+  background-color: #f5b24d;
+  transform: translateX(-50%) translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .coffee-menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .coffee-menu-header h2 {
+    font-size: 32px;
+  }
+
+  .coffee-menu-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}

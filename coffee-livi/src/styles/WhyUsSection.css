@@ -1,0 +1,129 @@
+.why-us {
+  padding: 60px 8% 90px;
+  background-color: #ffffff;
+}
+
+.why-us-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.why-us-header {
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.why-us-header h2 {
+  color: #603809;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.why-us-header p {
+  color: #707070;
+  font-size: 1rem;
+}
+
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.why-us-card {
+  background-color: #fff9f1;
+  border: 1px solid rgba(249, 192, 106, 0.42);
+  border-radius: 10px;
+  padding: 32px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  align-items: center;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.why-us-card:hover {
+  transform: translateY(-4px);
+  background-color: #ffeed6;
+  box-shadow: 0 10px 22px rgba(96, 56, 9, 0.08);
+}
+
+.why-us-icon {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-us-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.why-us-card h3 {
+  color: #603809;
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.why-us-card p {
+  color: #707070;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.why-us-cta {
+  text-align: center;
+  margin-top: 44px;
+}
+
+.why-us-cta-sub {
+  color: #707070;
+  font-size: 0.98rem;
+  margin-bottom: 6px;
+}
+
+.why-us-cta h3 {
+  color: #603809;
+  font-size: 1.85rem;
+  margin-bottom: 20px;
+}
+
+.why-us-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #f9c06a;
+  color: #1e1e1e;
+  border-radius: 999px;
+  padding: 13px 30px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 6px 12px rgba(249, 192, 106, 0.35);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.why-us-btn:hover {
+  background-color: #f5b24d;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .why-us-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .why-us-header h2 {
+    font-size: 32px;
+  }
+
+  .why-us-grid {
+    grid-template-columns: 1fr;
+  }
+}

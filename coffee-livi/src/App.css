@@ -5,4 +5,5 @@
   text-decoration: none;
   font-family: "Playfair Display", serif;
   list-style: none;
+  user-select: none;
 }

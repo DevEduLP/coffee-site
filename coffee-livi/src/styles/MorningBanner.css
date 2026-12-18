@@ -1,0 +1,136 @@
+.morning-banner {
+  position: relative;
+  background-image: url("../assets/background-hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 72px 8%;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.morning-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(28, 16, 8, 0.92) 0%,
+    rgba(45, 25, 12, 0.84) 55%,
+    rgba(28, 16, 8, 0.78) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.morning-banner-container {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  z-index: 2;
+}
+
+.morning-banner-content {
+  max-width: 480px;
+}
+
+.morning-banner-content h2 {
+  color: #ffffff;
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.morning-banner-content p {
+  color: #e6dfd7;
+  font-size: 1rem;
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+
+.morning-banner-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #f9c06a;
+  color: #1e1e1e;
+  border-radius: 999px;
+  padding: 13px 30px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.morning-banner-btn:hover {
+  background-color: #f5b24d;
+  transform: translateY(-2px);
+}
+
+.morning-banner-btn:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.morning-banner-visual {
+  position: relative;
+  width: 440px;
+  max-width: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.morning-banner-beans {
+  position: absolute;
+  right: -20px;
+  bottom: -24px;
+  width: 340px;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 1;
+  -webkit-mask-image: linear-gradient(to left, transparent 0%, #000 18%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to left, transparent 0%, #000 18%, #000 88%, transparent 100%);
+}
+
+.morning-banner-cup {
+  position: relative;
+  width: 100%;
+  max-width: 245px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  z-index: 2;
+}
+
+@media (max-width: 900px) {
+  .morning-banner {
+    padding: 56px 6%;
+  }
+
+  .morning-banner-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .morning-banner-visual {
+    width: 320px;
+    min-height: 260px;
+  }
+
+  .morning-banner-beans {
+    right: -20px;
+    bottom: -20px;
+    width: 280px;
+  }
+
+  .morning-banner-cup {
+    max-width: 210px;
+  }
+}

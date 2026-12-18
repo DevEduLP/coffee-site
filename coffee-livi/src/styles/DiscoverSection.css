@@ -1,0 +1,84 @@
+.discover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8% 120px;
+  gap: 40px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.discover-content {
+  max-width: 520px;
+  width: 100%;
+  z-index: 2;
+}
+
+.discover-text h1 {
+  color: #603809;
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.discover-text p {
+  color: #707070;
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.discover-btn {
+  background-color: #f9c06a;
+  color: #1e1e1e;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 32px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.discover-btn:hover {
+  background-color: #f5b24d;
+  transform: translateY(-2px);
+}
+
+.imagem-xicara {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.coffee-blast {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 300px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .discover {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6% 100px;
+  }
+
+  .discover-text h1 {
+    font-size: 36px;
+  }
+
+  .imagem-xicara {
+    max-width: 380px;
+  }
+
+  .coffee-blast {
+    width: 200px;
+  }
+}

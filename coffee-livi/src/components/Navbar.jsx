@@ -1,19 +1,76 @@
-import '../styles/Navbar.css'
+import { useEffect, useState } from "react";
+import "../styles/Navbar.css";
 
-function Navbar(){
+function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-    return (
-        <header>
-            <h1 className="logo">Coffee Livi</h1>
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 40);
+    };
 
-            <nav className='nav-links'>
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Menu</a></li>
-                <li><a href="#">Sobre Nós</a></li>
-                <li><a href="#">Contato</a></li>
-            </nav>
-        </header>
-    );
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const handleLinkClick = () => {
+    setMenuOpen(false);
+  };
+
+  return (
+    <header className={`navbar ${scrolled ? "navbar-scrolled" : ""}`}>
+      <div className="navbar-container">
+        <a href="#inicio" className="navbar-logo" onClick={handleLinkClick}>
+          Coffee Livi
+        </a>
+
+        <button
+          type="button"
+          className={`navbar-toggle ${menuOpen ? "is-open" : ""}`}
+          aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+          aria-expanded={menuOpen}
+          aria-controls="navbar-drawer"
+          onClick={() => setMenuOpen((prev) => !prev)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+
+        <div
+          id="navbar-drawer"
+          className={`navbar-menu ${menuOpen ? "is-open" : ""}`}
+        >
+          <nav className="navbar-links" aria-label="Navegação principal">
+            <a href="#" onClick={handleLinkClick}>Início</a>
+            <a href="#menu" onClick={handleLinkClick}>Menu</a>
+            <a href="#sobre" onClick={handleLinkClick}>Sobre nós</a>
+            <a href="#contato" onClick={handleLinkClick}>Contato</a>
+          </nav>
+
+          <div className="navbar-actions">
+            <a
+              href="#login"
+              className="navbar-login"
+              onClick={handleLinkClick}
+            >
+              Entrar
+            </a>
+            <a
+              href="#menu"
+              className="navbar-cta"
+              onClick={handleLinkClick}
+            >
+              Pedir agora
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  );
 }
 
 export default Navbar;

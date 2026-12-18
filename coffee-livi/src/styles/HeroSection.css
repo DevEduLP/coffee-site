@@ -1,0 +1,55 @@
+.hero {
+  background-image: 
+    linear-gradient(to right, rgba(30, 30, 30, 0.85) 0%, rgba(30, 30, 30, 0.3) 100%),
+    url('../assets/background-hero.png');
+  background-position: center; 
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;      
+  display: flex;
+  align-items: center;    
+  padding: 120px 8% 60px;
+  margin-top: -30px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+    max-width: 520px;
+    width: 100%;
+    gap: 12px;
+}
+
+.hero-title{
+    font-size: 220px;
+    font-family: "Clicker Script", cursive;
+    color: white;
+    font-weight: 400;
+}
+
+.hero-text {
+    color: white;
+    max-width: 480px; 
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.btn {
+    width: 134px;
+    height: 48px;
+    background-color: #F9C06A;
+    color: black;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+.btn:hover{
+    background-color: transparent;
+    border: 2px solid #F9C06A;
+    color: #F9C06A;
+}

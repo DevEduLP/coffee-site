@@ -1,35 +1,40 @@
+import coffee1 from '../assets/coffee-1.png'
+import coffee2 from '../assets/coffee-2.png'
+import coffee3 from '../assets/coffee-3.png'
+import coffee4 from '../assets/coffee-4.png'
+import badge1 from '../assets/badge 1.png'
+import bestprice from '../assets/best-price 1.png'
+import coffeebeans from '../assets/coffee-beans 1.png'
+import coffeecup from '../assets/coffee-cup 1.png'
+
 export const coffeeMenu = [
   {
     id: 1,
     name: "Cappuccino",
     ratio: "Café 50% | Leite 50%",
     price: 14.9,
-    image:
-      "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=80",
+    image: coffee1,
   },
   {
     id: 2,
     name: "Chai Latte",
     ratio: "Chai 50% | Leite 50%",
     price: 16.5,
-    image:
-      "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500&q=80",
+    image: coffee2,
   },
   {
     id: 3,
     name: "Macchiato",
     ratio: "Café 70% | Leite 30%",
     price: 13.9,
-    image:
-      "https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=500&q=80",
+    image: coffee3,
   },
   {
     id: 4,
     name: "Espresso",
     ratio: "Café 100% | Intenso",
     price: 9.9,
-    image:
-      "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500&q=80",
+    image: coffee4,
   },
 ];
 
@@ -38,25 +43,25 @@ export const featuresData = [
     id: 1,
     title: "Grãos Selecionados",
     description: "Grãos especiais escolhidos a dedo para um sabor marcante.",
-    icon: "beans",
+    icon: coffeebeans,
   },
   {
     id: 2,
     title: "Alta Qualidade",
     description: "Torra artesanal e preparo cuidadoso em cada xícara.",
-    icon: "quality",
+    icon: badge1,
   },
   {
     id: 3,
     title: "Extraordinário",
     description: "Um aroma e experiência diferentes de tudo que você já provou.",
-    icon: "cup",
+    icon: coffeecup,
   },
   {
     id: 4,
     title: "Preço Justo",
     description: "Cafés especiais com valores acessíveis para o seu dia a dia.",
-    icon: "price",
+    icon: bestprice,
   },
 ];
 
