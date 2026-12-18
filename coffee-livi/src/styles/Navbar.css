@@ -1,0 +1,27 @@
+header {
+    background-color: #392620;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+}
+
+.logo {
+    color: white;
+    font-family: "Clicker Script", cursive;
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li a{
+    color: white;
+    margin: 20px;
+}
+
+.nav-links li a:hover {
+    color: #F9C06A;
+}
